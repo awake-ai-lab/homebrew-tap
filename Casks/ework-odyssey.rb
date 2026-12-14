@@ -1,6 +1,6 @@
 cask "ework-odyssey" do
-  version "1.9.16"
-  sha256 "6d5c79f6fab8f30e5da639fe01ed7f9f03c8aaf3ee66cd4e88b4ecb110651cf6"
+  version "1.9.17"
+  sha256 "65667ee30645b7074c9f9802828f45a9f1dacf533a3e0b0950f78d1198f459bb"
 
   url "https://updates.evanarts.com/releases/v#{version}/sherlock-mac-arm64.dmg"
   name "EWork Odyssey"
